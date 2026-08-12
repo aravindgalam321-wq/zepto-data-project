@@ -16,3 +16,7 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Module 3 generated files
+support_assistant/chroma_db/
+support_assistant/__pycache__/
